@@ -16,7 +16,6 @@ body {
     padding: 40px 24px 48px;
 }
 
-
 .mp {
     display: flex;
     align-items: center;
@@ -24,7 +23,6 @@ body {
     position: relative;
     margin-bottom: 50px;
 }
-
 
 .graybg {
     background-color: #f4f5f5;
@@ -60,20 +58,31 @@ body {
     margin-bottom: 40px;
 }
 
-.stat-item {
-    font-size: 22px;
+.stat-item h3 {
+    font-size: 24px;
     font-weight: 700;
+    color: #252525;
     margin-bottom: 6px;
 }
 
-.stat-item {
+
+.stat-item h3::after {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 3px;
+    background-color: #252525;
+    margin-top: 8px;
+    border-radius: 2px;
+}
+
+.stat-item p {
     font-size: 12px;
     color: #2f2f2f;
-    max-width: 90px;
+    max-width: 95px;
     line-height: 1.4;
     font-weight: 500;
 }
-
 
 .btn {
     display: inline-block;
@@ -91,19 +100,19 @@ body {
     background-color: #497b2e;
 }
 
-
 .hero-image {
     width: 45%;
     margin-left: -10%; 
     z-index: 2;
+    margin-top: 190px;
 }
 
 .hero-image img {
     width: 100%;
     height: auto;
     display: block;
+    
 }
-
 
 .plant-cards {
     display: flex;
@@ -117,12 +126,11 @@ body {
     align-items: center;
     gap: 16px;
     border: 3px solid #9a9999;
-    color:#9a9999;
+    color: #9a9999;
     border-radius: 16px;
     padding: 20px 24px;
     background-color: white;
 }
-
 
 .plant-card img {
     width: 70px;
@@ -131,7 +139,6 @@ body {
     flex-shrink: 0;
     transform: scale(1.1);
     border-radius: 50px;
-    
 }
 
 .plant-card p {
@@ -139,4 +146,44 @@ body {
     line-height: 1.4;
     color: #444444;
     font-weight: 500;
+}
+
+
+
+
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px 16px 32px;
+    }
+
+    .graybg {
+        padding: 32px 24px;
+        border-radius: 0 0 50px 0;
+    }
+
+    .mtxt {
+        font-size: 32px;
+    }
+
+    .list {
+        flex-wrap: wrap;
+        gap: 24px;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+        padding: 14px 24px;
+        font-size: 17px;
+    }
+
+    .hero-image {
+        width: 90%;
+        margin-top: -15px;
+    }
+
+    .plant-card {
+        flex: 1 1 100%;
+    }
 }
