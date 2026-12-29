@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #252525;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto; 
+    padding: 40px 24px 48px;
+}
+
+
+.mp {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    margin-bottom: 50px;
+}
+
+
+.graybg {
+    background-color: #f4f5f5;
+    width: 65%;
+    padding: 60px 100px 60px 60px;
+    border-radius: 0 0 120px 0; 
+}
+
+.mtxt {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+.green-text {
+    color: #46782B;
+}
+
+.stxt {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #2f2f2f;
+    max-width: 440px;
+    margin-bottom: 36px;
+    font-weight: 500;
+}
+
+
+.list {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.stat-item {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.stat-item {
+    font-size: 12px;
+    color: #2f2f2f;
+    max-width: 90px;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+
+.btn {
+    display: inline-block;
+    background-color: #46782B;
+    color: white;
+    text-decoration: none;
+    padding: 16px 36px;
+    border-radius: 30px;
+    font-size: 19px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #497b2e;
+}
+
+
+.hero-image {
+    width: 45%;
+    margin-left: -10%; 
+    z-index: 2;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.plant-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.plant-card {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border: 3px solid #9a9999;
+    color:#9a9999;
+    border-radius: 16px;
+    padding: 20px 24px;
+    background-color: white;
+}
+
+
+.plant-card img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    flex-shrink: 0;
+    transform: scale(1.1);
+    border-radius: 50px;
+    
+}
+
+.plant-card p {
+    font-size: 13px;
+    line-height: 1.4;
+    color: #444444;
+    font-weight: 500;
+}
